@@ -1,4 +1,4 @@
-# daw-back
+# Proyecto final para la asignatura de Desarrollo de Aplicaciones Web (DAW) en el máster de Desarrollo de Aplicaciones y Servicios Web de la Universidad de Alicante.
 
 API REST para la gestión de reservas y carta de restaurante, desarrollada con ASP.NET Core y Entity Framework Core.
 
